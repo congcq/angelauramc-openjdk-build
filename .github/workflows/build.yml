@@ -58,6 +58,8 @@ jobs:
     steps:
     - name: Checkout repository
       uses: actions/checkout@v4
+    - name: install JDK 8
+      run: brew install temurin@8
 
     - name: Build with CI build script
       run: |
